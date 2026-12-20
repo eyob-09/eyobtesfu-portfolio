@@ -1,0 +1,541 @@
+
+<header class="site-header">
+  <div class="container nav-container">
+    <a href="#home" class="brand">
+      <img
+        src="/images/eyob-tesfu.webp"
+        alt="Eyob Tesfu"
+        class="brand-photo"
+      />
+      <span class="brand-name">EYOB<span>.</span></span>
+    </a>
+
+    <button
+      class="menu-toggle"
+      (click)="toggleMenu()"
+      aria-label="Toggle navigation"
+    >
+      ☰
+    </button>
+
+    <nav [class.open]="menuOpen">
+      <a href="#home" (click)="closeMenu()">Home</a>
+      <a href="#about" (click)="closeMenu()">About</a>
+      <a href="#experience" (click)="closeMenu()">Experience</a>
+      <a href="#projects" (click)="closeMenu()">Projects</a>
+      <a href="#skills" (click)="closeMenu()">Skills</a>
+      <a href="#contact" (click)="closeMenu()">Contact</a>
+      <a href="#contact" class="nav-cta" (click)="closeMenu()">Let's Talk</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+
+      <div class="hero-content">
+        <span class="eyebrow">
+          TECHNOLOGY LEADERSHIP & SOFTWARE ENGINEERING
+        </span>
+
+        <h1>
+          Building Digital Solutions.
+          <span>Leading Technology Forward.</span>
+        </h1>
+
+        <p class="hero-description">
+          I'm Eyob Tesfu, a technology professional specializing in
+          technical project management, software engineering, digital
+          banking platforms, and enterprise technology delivery.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            Explore My Work
+          </a>
+
+          <a
+            href="/documents/Eyob_Tesfu_Technical_Project_Manager_CV.pdf"
+            class="btn btn-outline"
+            download
+          >
+            Download My CV ↓
+          </a>
+        </div>
+
+        <div class="social-links">
+          <a
+            href="https://github.com/eyob-09"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub ↗
+          </a>
+
+          <a
+            href="https://www.linkedin.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- TECHNOLOGY LEADERSHIP PANEL -->
+      <div class="hero-visual">
+        <div class="visual-glow"></div>
+
+        <div class="architecture-card">
+
+          <div class="architecture-header">
+            <span class="status-dot"></span>
+            <span>TECHNOLOGY LEADERSHIP</span>
+            <span class="live-label">DIGITAL</span>
+          </div>
+
+          <div class="architecture-center">
+            <div class="architecture-icon">⌘</div>
+            <h3>Digital Ecosystems</h3>
+            <p>Building scalable technology platforms</p>
+          </div>
+
+          <div class="architecture-grid">
+
+            <div class="tech-node">
+              <span>01</span>
+              <strong>Strategy</strong>
+              <small>Technology vision</small>
+            </div>
+
+            <div class="tech-node">
+              <span>02</span>
+              <strong>Engineering</strong>
+              <small>Software delivery</small>
+            </div>
+
+            <div class="tech-node">
+              <span>03</span>
+              <strong>Cloud & DevOps</strong>
+              <small>Scalable platforms</small>
+            </div>
+
+            <div class="tech-node">
+              <span>04</span>
+              <strong>Leadership</strong>
+              <small>Team collaboration</small>
+            </div>
+
+          </div>
+
+          <div class="architecture-footer">
+            <span>PLAN</span>
+            <span class="connector"></span>
+            <span>BUILD</span>
+            <span class="connector"></span>
+            <span>DELIVER</span>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROFESSIONAL METRICS -->
+  <section class="metrics-section">
+    <div class="container metrics-grid">
+
+      <div class="metric">
+        <h2>1M+</h2>
+        <p>Customers Supported</p>
+      </div>
+
+      <div class="metric">
+        <h2>50K+</h2>
+        <p>Daily Transactions</p>
+      </div>
+
+      <div class="metric">
+        <h2>20+</h2>
+        <p>System Integrations</p>
+      </div>
+
+      <div class="metric">
+        <h2>10+</h2>
+        <p>Technical Team Members</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+
+      <span class="section-label">GET TO KNOW ME</span>
+      <h2 class="section-title">About Me</h2>
+
+      <div class="about-grid">
+
+        <div>
+          <h3>Technology. Leadership. Impact.</h3>
+
+          <p>
+            I am a technology professional with experience in software
+            engineering, digital banking platforms, enterprise systems,
+            and technical team leadership.
+          </p>
+
+          <p>
+            My work combines hands-on engineering with technology
+            delivery, platform modernization, system integration,
+            operational improvement, and cross-functional collaboration.
+          </p>
+
+          <p>
+            I am passionate about building reliable, scalable digital
+            solutions that solve real business problems.
+          </p>
+        </div>
+
+        <div class="education-card">
+          <h3>Education</h3>
+
+          <div class="education-item">
+            <span>MASTER'S DEGREE</span>
+            <h4>Computer Science – Software Engineering</h4>
+            <p>Addis Ababa University</p>
+          </div>
+
+          <div class="education-item">
+            <span>BACHELOR'S DEGREE</span>
+            <h4>Computer Science</h4>
+            <p>Hawassa University</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section section-alt">
+    <div class="container">
+
+      <span class="section-label">MY PROFESSIONAL JOURNEY</span>
+      <h2 class="section-title">Experience</h2>
+
+      <div class="timeline">
+
+        <article class="timeline-item">
+          <span class="timeline-date">December 2024 – Present</span>
+          <h3>Online Channel System Technical Lead</h3>
+          <h4>Dashen Bank S.C.</h4>
+
+          <p>
+            Leading technical activities across digital banking channels,
+            including platform modernization, technical delivery,
+            integrations, production operations, and engineering coordination.
+          </p>
+
+          <div class="tag-list">
+            <span>Digital Banking</span>
+            <span>Technical Leadership</span>
+            <span>Microservices</span>
+            <span>Kubernetes</span>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-date">April 2023 – Present</span>
+          <h3>Software Engineer</h3>
+          <h4>Dashen Bank S.C.</h4>
+
+          <p>
+            Contributing to the development, integration, maintenance,
+            and modernization of digital banking applications and
+            enterprise software platforms.
+          </p>
+
+          <div class="tag-list">
+            <span>Java</span>
+            <span>Spring Boot</span>
+            <span>Angular</span>
+            <span>REST APIs</span>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-date">September 2019 – July 2023</span>
+          <h3>Head of Information Technology</h3>
+          <h4>BPE</h4>
+
+          <p>
+            Led IT activities, software development initiatives,
+            enterprise infrastructure, database administration,
+            and internal business system improvements.
+          </p>
+
+          <div class="tag-list">
+            <span>IT Management</span>
+            <span>ERP</span>
+            <span>Team Leadership</span>
+            <span>Infrastructure</span>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-date">September 2014 – December 2018</span>
+          <h3>System Administrator</h3>
+          <h4>BPE</h4>
+
+          <p>
+            Supported enterprise IT infrastructure, systems,
+            networks, databases, and technology operations.
+          </p>
+        </article>
+
+        <article class="timeline-item">
+          <span class="timeline-date">September 2010 – July 2014</span>
+          <h3>System Network Administrator</h3>
+          <h4>NBC-Interpol Ethiopia</h4>
+
+          <p>
+            Supported IT systems, network infrastructure,
+            and enterprise technology operations.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+
+      <span class="section-label">WHAT I HAVE WORKED ON</span>
+      <h2 class="section-title">Selected Projects</h2>
+
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <span class="project-number">01 / DIGITAL BANKING</span>
+          <h3>Dashen Super App Revamp</h3>
+
+          <p>
+            Digital banking platform modernization focused on
+            customer experience, scalability, platform reliability,
+            and operational readiness.
+          </p>
+
+          <div class="tag-list">
+            <span>Java</span>
+            <span>Spring Boot</span>
+            <span>Kubernetes</span>
+            <span>Redis</span>
+          </div>
+        </article>
+
+<article class="project-card">
+  <div class="project-number">02</div>
+  <div class="project-content">
+
+    <h3>Mobile Plus Digital Banking System</h3>
+
+    <p>
+      Technical leadership and operational support of Dashen Bank's
+      Mobile plus ( CR2 BankWorld ) digital banking platform, supporting digital
+      banking channels, service integrations, system reliability,
+      and continuous improvement of enterprise banking services.
+    </p>
+
+    <div class="tag-list">
+      <span>Digital Banking</span>
+      <span>Mobile Banking</span>
+      <span>Internet Banking</span>
+      <span>API Integration</span>
+    </div>
+
+    <a
+      class="project-link"
+      href="https://cr2.com/"
+      target="_blank"
+      rel="noopener noreferrer">
+      Platform Information ↗
+    </a>
+  </div>
+</article>
+
+        <article class="project-card">
+          <span class="project-number">03 / E-COMMERCE</span>
+          <h3>MagNet Ecommerce Platform</h3>
+
+          <p>
+            An enterprise ecommerce architecture initiative
+            designed around independently deployable services,
+            GitOps, Kubernetes, and automated delivery.
+          </p>
+
+          <div class="tag-list">
+            <span>Microservices</span>
+            <span>GitHub</span>
+            <span>Kubernetes</span>
+            <span>Argo CD</span>
+          </div>
+
+          <a
+            href="https://github.com/MagNet-ecommerce-platform/magnet-ecommerce-platform"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="project-link"
+          >
+            View Project ↗
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+
+      <span class="section-label">MY EXPERTISE</span>
+      <h2 class="section-title">Technical Skills</h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <h3>Software Engineering</h3>
+          <div class="skill-tags">
+            <span>Java</span>
+            <span>Spring Boot</span>
+            <span>Angular</span>
+            <span>TypeScript</span>
+            <span>JavaScript</span>
+            <span>Ionic</span>
+            <span>REST APIs</span>
+            <span>Microservices</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>Cloud & DevOps</h3>
+          <div class="skill-tags">
+            <span>Docker</span>
+            <span>Kubernetes</span>
+            <span>Jenkins</span>
+            <span>Git</span>
+            <span>CI/CD</span>
+            <span>Argo CD</span>
+            <span>Vault</span>
+            <span>Nginx</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>Databases</h3>
+          <div class="skill-tags">
+            <span>PostgreSQL</span>
+            <span>Oracle</span>
+            <span>SQL Server</span>
+            <span>MongoDB</span>
+            <span>Redis</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3>Technology Management</h3>
+          <div class="skill-tags">
+            <span>Agile</span>
+            <span>Project Management</span>
+            <span>Technical Delivery</span>
+            <span>Team Leadership</span>
+            <span>System Integration</span>
+            <span>Incident Management</span>
+            <span>Disaster Recovery</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  
+<!-- CONTACT -->
+<section id="contact" class="section contact-section">
+  <div class="container contact-content">
+
+    <span class="section-label">LET'S CONNECT</span>
+    <h2 class="section-title">Let's Build Something Great.</h2>
+
+    <p>
+      Interested in technology leadership, software engineering,
+      or digital transformation opportunities? Let's connect.
+    </p>
+
+    <div class="contact-details">
+
+      <div class="contact-item">
+        <span class="contact-icon">✉</span>
+        <div>
+          <a href="mailto:eyobtesfu0@gmail.com">
+            eyobtesfu0@gmail.com
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <span class="contact-icon">☎</span>
+        <div>
+          <h3>Phone / WhatsApp</h3>
+          <a href="tel:+251912253007">
+            +251 912 253 007
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="hero-actions">
+      <a href="mailto:eyobtesfu0@gmail.com" class="btn btn-primary">
+        Send Me an Email
+      </a>
+
+      <a
+        href="https://wa.me/251912253007"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-outline"
+      >
+        WhatsApp Me
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-content">
+
+    <a href="#home" class="brand">
+      <img
+        src="/images/eyob-tesfu.webp"
+        alt="Eyob Tesfu"
+        class="brand-photo"
+      />
+      <span class="brand-name">EYOB<span>.</span></span>
+    </a>
+
+    <p>© {{ currentYear }} Eyob Tesfu. All rights reserved.</p>
+
+    <a href="#home">Back to top ↑</a>
+
+  </div>
+</footer>
